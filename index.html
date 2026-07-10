@@ -1,11 +1,111 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
+<html lang="en"> 
+    <head> <meta charset="UTF-8"> 
+    <title>Rock Paper Scissors UI</title>
+     <style> 
+     body { 
+     font-family: Arial, sans-serif; 
+     background: linear-gradient(135deg, #667eea, #764ba2); 
+     color: white; 
+     text-align: center; 
+     margin: 0; height: 100vh; 
+     display: flex; 
+     justify-content: center; 
+     align-items: center; 
+     }
+
+    .container {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+    margin-bottom: 20px;
+    }
+
+    .scoreboard {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 18px;
+    }
+
+    .choices {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    }
+
+    .choice {
+    font-size: 30px;
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    background: rgba(255,255,255,0.2);
+    }
+
+    .choice:hover {
+    transform: scale(1.2);
+    background: rgba(255,255,255,0.4);
+    }
+
+    .display {
+    margin-top: 15px;
+    font-size: 16px;
+    }
+
+    .result {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    }
+
+    button.reset {
+    margin-top: 20px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #ff4757;
+    color: white;
+    }
+
+    button.reset:hover {
+    background: #e84118;
+    }
+
+</style> 
+</head> 
 <body>
+
+<div class="container"> <h1>Rock Paper Scissors</h1>
+
+<div class="scoreboard">
+  <div>Player: <span id="player-score">0</span></div>
+  <div>Computer: <span id="computer-score">0</span></div>
+</div>
+
+<div class="choices">
+  <div class="choice" id="rock">🪨</div>
+  <div class="choice" id="paper">📄</div>
+  <div class="choice" id="scissors">✂️</div>
+</div>
+
+<div class="display">
+  <div>You chose: <span id="player-choice">-</span></div>
+  <div>Computer chose: <span id="computer-choice">-</span></div>
+</div>
+
+<div class="result" id="result">Make your move!</div>
+
+<button class="reset" id="reset">Reset</button>
+
+</div>
     <script src="index.js"></script>
+    <script src="UIs.js"></script>
 </body>
 </html>
